@@ -1,4 +1,5 @@
 Status: Public Protocol Draft v1.0
+
 This document defines a proposed public protocol for regulating human judgment behavior in irreversible decision-making situations. 
 Abstract
 As the capabilities of artificial intelligence systems in information analysis, decision-making advice, and automatic execution rapidly increase, human society is entering an unprecedented stage: decision-making is being automated, while irreversible consequences are still borne by humans. 
